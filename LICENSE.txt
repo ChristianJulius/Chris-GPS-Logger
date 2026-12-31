@@ -1,0 +1,24 @@
+GPS Logger 0.35
+Copyright © Christian Julius 2026.
+
+Die offizielle App ist in ihrem gesamten Funktionsumfang kostenlos nutzbar.
+Spenden sind freiwillig; keine Funktion ist an eine Spende gebunden.
+Die Urheberrechte am eigenen App-Anteil bleiben vorbehalten.
+
+Drittkomponenten:
+- Mapsforge 0.25.0, Copyright mapsforge.org und Mitwirkende,
+  GNU Lesser General Public License Version 3 oder später. Die vollständigen
+  Lizenztexte, Upstream-Quellen und die getrennten App-Objektdateien zur
+  erneuten Verknüpfung stehen im LGPL-Relink-Paket des jeweiligen Releases.
+  Änderungen an Bibliotheksanteilen und Reverse Engineering zu deren
+  Debugging sowie die erneute Kombination mit der App sind im Rahmen der
+  LGPL ausdrücklich gestattet.
+- AndroidSVG 1.4, Copyright Big Badaboom/Paul LeBeau und Mitwirkende,
+  Apache License 2.0, siehe Lizenz-/Quellpaket.
+- Kartendaten © OpenStreetMap-Mitwirkende, ODbL.
+  https://www.openstreetmap.org/copyright
+- Online-Topokarte: OpenTopoMap-R.
+  https://github.com/sletuffe/OpenTopoMap
+
+Die Lizenztexte stehen außerdem direkt in den Einstellungen der App.
+Drittanbieterrechte bleiben unberührt.
