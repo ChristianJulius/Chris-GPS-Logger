@@ -9,4 +9,6 @@ Die App erfasst mit deiner Android-Standortberechtigung GPS-Daten für die Anzei
 - Dateien können über die von dir gewählte Android-Teilen-Funktion an andere Apps weitergegeben werden. Dabei können Standort- und Zeitinformationen enthalten sein.
 - Der freiwillige Spendenknopf öffnet PayPal im Browser; dort gelten die Datenschutzhinweise von PayPal. Die App verarbeitet keine Zahlungsdaten selbst.
 
+Der wöchentliche Hinweis speichert ausschließlich lokal den Zeitpunkt seiner Anzeige und gegebenenfalls die freiwillige Selbstauskunft „Bereits gespendet“. Die Selbstauskunft pausiert den Hinweis 30 Tage; die App prüft keine PayPal-Zahlung.
+
 Die App ist ohne Spende vollständig nutzbar.
