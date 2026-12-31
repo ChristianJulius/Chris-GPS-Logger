@@ -1,7 +1,7 @@
 # Chris GPS Logger
 **Kostenlose Android-App für GPS-Aufzeichnungen, Hotspots und direkte Zielpeilung.**
 
-Kein Konto, kein Abo, keine PRO-Version. Alle Funktionen sind kostenlos. Wer die Entwicklung unterstützen möchte, findet in den Einstellungen einen freiwilligen Spendenknopf.
+Kein Konto, kein Abo, keine PRO-Version. Alle Funktionen sind kostenlos. Wer die Entwicklung unterstützen möchte, findet in den Einstellungen einen freiwilligen Spendenknopf. Ein freundlicher Hinweis erscheint beim Öffnen der Logger-Ansicht höchstens einmal in sieben Tagen, nicht während einer Aufnahme. „Bereits gespendet“ pausiert die Erinnerung 30 Tage. Der Hinweis beruht auf einer freiwilligen Selbstauskunft.
 
 ## Download
 
